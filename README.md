@@ -190,38 +190,3 @@ Text Input
 | **No GPU Available** | Change `"device": "cuda"` → `"device": "cpu"` in config.json (much slower) |
 | **Generation Quality Poor** | Increase training epochs or dataset size |
 
-## 📚 Resources
-
-- **Original GILL Paper**: https://arxiv.org/abs/2305.17431
-- **CLIP**: https://github.com/openai/CLIP
-- **Stable Diffusion**: https://huggingface.co/runwayml/stable-diffusion-v1-5
-- **DistilGPT2**: https://huggingface.co/distilgpt2
-
-## 🎯 Next Steps
-
-1. **Collect more data**: Replace sample dataset with 500+ real image-caption pairs
-2. **Fine-tune components**: Unfreeze and train CLIP encoder with adapter layers (LoRA)
-3. **Add retrieval**: Pre-compute CLIP embeddings of a large image corpus for retrieval
-4. **Deploy**: Convert to ONNX and deploy on edge devices
-5. **Multi-modal dialog**: Add conversation history handling
-
-## 📝 License
-
-Apache 2.0 (matching original GILL repository)
-
-## 🤝 Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{koh2023generating,
-  title={Generating Images with Multimodal Language Models},
-  author={Koh, Jing Yu and Fried, Daniel and Salakhutdinov, Ruslan},
-  journal={NeurIPS},
-  year={2023}
-}
-```
-
----
-
-**Author's Note**: This is a lightweight research implementation. For production use, consider the official GILL repository.
